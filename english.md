@@ -24,6 +24,7 @@ title: English
     <p>Tel: +81-749-27-1067</p>
     <p>kenichi-satoh _at_ biwako.shiga-u.ac.jp (Please replace _at_ by @)</p>
     <p><a href="https://orcid.org/0000-0003-4436-9347">ORCID: 0000-0003-4436-9347</a></p>
+    <p><a href="https://scholar.google.com/citations?user=EeXIb3gAAAAJ">Google Scholar</a> | <a href="https://researchmap.jp/read0046045?lang=en">Researchmap</a></p>
   </div>
 </div>
 
