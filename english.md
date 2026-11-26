@@ -133,7 +133,7 @@ title: English
 
     <li>T. Nakama et al.: Respir Care, 70(8), 979-986, 2025. <a class="pub-link" href="https://doi.org/10.1089/respcare.12237">DOI</a></li>
 
-    <li>A. Jimura et al.: ERA, Vols. 41 &amp; 42, pp. 3-22, 2025.</li>
+    <li>A. Jimura et al.: ERA, Vols. 41 &amp; 42, pp. 3-22, 2025. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1010025255204935298">CiNii</a></li>
 
     <li>R. Kawabata-Iwakawa et al.: Int J Clin Oncol, 29, 1334-1346, 2024. <a class="pub-link" href="https://doi.org/10.1007/s10147-024-02552-w">DOI</a></li>
 
@@ -141,7 +141,7 @@ title: English
 
     <li>A. Goto et al.: Lancet Reg Health West Pac, 40, 100946, 2023. <a class="pub-link" href="https://doi.org/10.1016/j.lanwpc.2023.100946">DOI</a></li>
 
-    <li>L. Kinoshita et al.: Front Commun, 8, 2023. <a class="pub-link" href="https://doi.org/10.3389/fcomm.2023.1008108">DOI</a></li>
+    <li>L. Kinoshita et al.: Front Commun, 8, 1008108, 2023. <a class="pub-link" href="https://doi.org/10.3389/fcomm.2023.1008108">DOI</a></li>
 
     <li>Y. Kuroda et al.: Int J Environ Res Public Health, 19(16), 10094, 2022. <a class="pub-link" href="https://doi.org/10.3390/ijerph191610094">DOI</a></li>
 
@@ -181,9 +181,9 @@ title: English
 
     <li><strong class="author-highlight">K. Satoh</strong> et al.: Am J Math Manage Sci, 35(4), 353-360, 2016. <a class="pub-link" href="https://doi.org/10.1080/01966324.2016.1215945">DOI</a></li>
 
-    <li>J. Matsuba et al.: Hiroshima J Med Sci, 65(2), 35-43, 2016. <a class="pub-link" href="https://ir.lib.hiroshima-u.ac.jp/00040781">Link</a></li>
+    <li>J. Matsuba et al.: Hiroshima J Med Sci, 65(2), 35-43, 2016. <a class="pub-link" href="https://hiroshima.repo.nii.ac.jp/records/2013712">Link</a></li>
 
-    <li>N. Hara et al.: Hiroshima J Med Sci, 65(2), 45-51, 2016. <a class="pub-link" href="https://ir.lib.hiroshima-u.ac.jp/00040782">Link</a></li>
+    <li>N. Hara et al.: Hiroshima J Med Sci, 65(2), 45-51, 2016. <a class="pub-link" href="https://hiroshima.repo.nii.ac.jp/records/2013713">Link</a></li>
 
     <li><strong class="author-highlight">K. Satoh</strong> and T. Tonda: Am J Math Manage Sci, 35(3), 183-193, 2016. <a class="pub-link" href="https://doi.org/10.1080/01966324.2015.1137253">DOI</a></li>
 
@@ -191,7 +191,7 @@ title: English
 
     <li><strong class="author-highlight">K. Satoh</strong> and T. Tonda: J Japan Stat Soc, 44(1), 25-41, 2014. <a class="pub-link" href="https://doi.org/10.14490/jjss.44.25">DOI</a></li>
 
-    <li>K. Ito et al.: Asian Pac J Cancer Prev, 14(8), 4897-902, 2013. <a class="pub-link" href="https://doi.org/10.7314/APJCP.2013.14.8.4897">DOI</a></li>
+    <li>K. Ito et al.: Asian Pac J Cancer Prev, 14(8), 4897-4902, 2013. <a class="pub-link" href="https://doi.org/10.7314/APJCP.2013.14.8.4897">DOI</a></li>
 
     <li>K. Kamo et al.: Commun Stat Theory Methods, 42, 1911-1921, 2013. <a class="pub-link" href="https://doi.org/10.1080/03610926.2011.600504">DOI</a></li>
 
@@ -219,7 +219,7 @@ title: English
 
     <li>K. Tanaka et al.: Radiat Res, 171, 290-301, 2009. <a class="pub-link" href="https://doi.org/10.1667/RR1238.1">DOI</a></li>
 
-    <li>K. Nijiati et al.: Hiroshima J Med Sci, 57(2), 61-67, 2008. <a class="pub-link" href="https://ir.lib.hiroshima-u.ac.jp/00034953">Link</a></li>
+    <li>K. Nijiati et al.: Hiroshima J Med Sci, 57(2), 61-67, 2008. <a class="pub-link" href="https://hiroshima.repo.nii.ac.jp/records/2013603">Link</a></li>
 
     <li>K. Kamo et al.: Jpn J Clin Oncol, 37(2), 150-155, 2007. <a class="pub-link" href="https://doi.org/10.1093/jjco/hyl143">DOI</a></li>
 
@@ -231,7 +231,7 @@ title: English
 
     <li>Y. Nitta et al.: J Vet Med Sci, 68(7), 647-653, 2006. <a class="pub-link" href="https://doi.org/10.1292/jvms.68.647">DOI</a></li>
 
-    <li>M. M. Rahman et al.: Hiroshima J Med Sci, 55(1), 17-28, 2006. <a class="pub-link" href="https://ir.lib.hiroshima-u.ac.jp/00034922">Link</a></li>
+    <li>M. M. Rahman et al.: Hiroshima J Med Sci, 55(1), 17-28, 2006. <a class="pub-link" href="https://hiroshima.repo.nii.ac.jp/records/2013572">Link</a></li>
 
     <li><strong class="author-highlight">K. Satoh</strong> and M. Ohtaki: Commun Stat Theory Methods, 35-4, 641-648, 2006. <a class="pub-link" href="https://doi.org/10.1080/03610920500498790">DOI</a></li>
 
