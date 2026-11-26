@@ -145,7 +145,7 @@ title: 論文
 </div>
 
 <div class="section">
-  <h2 class="section-title">■研究報告・紀要・研究会特集号論文（査読無）　40件</h2>
+  <h2 class="section-title">■研究報告・紀要・研究会特集号論文（査読無）　45件</h2>
   <p style="font-size:0.9rem; line-height:1.8;">多くは，広島と長崎で交互に開催される「原子爆弾後障害研究会」における報告であり，広島医学・長崎医学会雑誌に収載されています．<a href="http://www.gentaikyo.or.jp/hibakushaJigyo/kenkyukaiSakuin.html">同研究会の索引</a></p>
   <div class="card">
     <ol class="pub-list" reversed>
@@ -155,11 +155,15 @@ title: 論文
       <li>山崎初枝, 三次舞, <strong class="author-highlight">佐藤健一</strong>, 加島浩子: 地産地消活動と消費者意識の動向について, 比治山大学紀要, 25, 171-180, 2018. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520009407232453760">CiNii</a></li>
       <li>山崎初枝, 河合亜利沙, <strong class="author-highlight">佐藤健一</strong> : 広島の中山間地域における地産地消を通した地域連携の取り組み ―ひろしま　さとやま未来博2017に参加して―, 比治山大学短期大学部紀要, 53, 33-44, 2018. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1050014282714667392">CiNii</a></li>
       <li><strong class="author-highlight">佐藤健一</strong>, 久保田明子, 根本真実, 長谷川有史: 経時変化をともなう被ばく・被災関連資料のテキスト解析, 広島医学, 71, 4, 291-294, 2018. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1523669553241524352">CiNii</a></li>
+      <li>冨田哲治, <strong class="author-highlight">佐藤健一</strong>, 和泉志津恵: 広島・長崎平和宣言における平和観の経時変化の違いについて ～単語出現頻度に基づく考察～, 広島医学, 71, 302-305, 2018. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520291855073489024">CiNii</a></li>
       <li><strong class="author-highlight">佐藤健一</strong>, 冨田哲治, 保田浩志, 川上秀史, 田代聡: 広島原爆被爆者コホートデータにおける固形がん死亡危険度に対する中性子線の生物学的効果比について, 広島医学 71, 4, 327-330, 2018. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520854805822117888">CiNii</a></li>
       <li><strong class="author-highlight">佐藤健一</strong>, 冨田哲治, 大谷敬子, 佐藤裕哉, 原憲行, 川上秀史, 瀧原義宏, 星正治, 大瀧慈: 広島原爆被爆者における固形がん死亡危険度に対する非初期放射線の影響とその被爆時年齢依存性について, 広島医学, 69, 380-384, 2016 <a class="pub-link" href="https://cir.nii.ac.jp/crid/1524232505542326144">CiNii</a></li>
       <li>冨田哲治, <strong class="author-highlight">佐藤健一</strong>，大谷敬子，佐藤裕哉，原 憲行，川上秀史，瀧原義宏，星 正治，大瀧 慈: 広島原爆被爆者における性別・被爆時年齢階級別固形がん死亡危険度の被爆時所在地に関する空間分布の特徴, 広島医学, 69, 342-345, 2016. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1521699229743786368">CiNii</a></li>
       <li>大瀧 慈, 大谷敬子，冨田哲治，佐藤裕哉，原 憲行，川上秀史，瀧原義宏，星 正治，<strong class="author-highlight">佐藤健一</strong>: 広島原爆被爆者における固形がん死亡超過の主要因は初期被爆線量ではない －性別・被爆時年齢階級別の初期線量・被爆距離の説明力の比較解析－, 広島医学, 69, 369-373, 2016. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520854805268148480">CiNii</a></li>
       <li>佐藤裕哉, <strong class="author-highlight">佐藤健一</strong>, 原 憲行, 布施博之, 冨田哲治, 原田結花, 大瀧 慈: 広島原爆入市被爆者の移動経路からみた健康影響評価の試み, 広島医学, 69, 351-353, 2016. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1523669554764751872">CiNii</a></li>
+      <li>大瀧慈, 大谷敬子, 冨田哲治, 佐藤裕哉, 原憲行, 川上秀史, 瀧原義宏, 星正治, <strong class="author-highlight">佐藤健一</strong>: 広島原爆被爆者における後障害の主要因は放射性微粒子被曝である, 長崎医学会雑誌, 91, 216-223, 2016. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520009408110371072">CiNii</a></li>
+      <li>佐藤裕哉, <strong class="author-highlight">佐藤健一</strong>, 冨田哲治, 原憲行, 布施博之, 大谷敬子, 川上秀史, 瀧原義宏, 星正治, 大瀧慈: 広島原爆被爆者位置情報の拡張の試み, 長崎医学会雑誌, 91, 206-209, 2016. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520572357977925888">CiNii</a></li>
+      <li>杉原清香, 久保田明子, 佐藤裕哉, <strong class="author-highlight">佐藤健一</strong>, 瀧原義宏: 原爆被ばくに関連する医学記録の再評価 ～京都帝国大学原爆調査班資料地図化の試み～, 長崎医学会雑誌, 91, 202-205, 2016. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520572357633205760">CiNii</a></li>
       <li><strong class="author-highlight">佐藤健一</strong>, 冨田哲治, 大谷敬子, 佐藤裕哉, 原憲行, 川上秀史, 瀧原義宏, 星正治, 大瀧慈: 広島大学におけるDS02準拠の原爆線量評価体系(ABS16D)の実装について, 長崎医学会雑誌, 91, 197-201, 2016 <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520572357270780416">CiNii</a></li>
       <li>冨田哲治, <strong class="author-highlight">佐藤健一</strong>, 和泉志津恵: 広島平和宣言における単語出現頻度に基づく広島の平和観の経時変化について, 長崎医学会雑誌, 91, 176-179, 2016 <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520009408387608192">CiNii</a></li>
       <li>冨田哲治, <strong class="author-highlight">佐藤健一</strong>, 大谷敬子, 大瀧慈: LSSデータにおける初期線量で説明できない固形がん死亡危険度の特異的な被爆時年齢・被爆距離依存性について, 広島医学, 67, 298-301, 2014. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1524232503261898880">CiNii</a></li>
@@ -167,6 +171,7 @@ title: 論文
       <li>大谷敬子,大瀧慈, 原憲行, 平林今日子, <strong class="author-highlight">佐藤健一</strong>: 広島原爆被爆者動態調査に基づく全死因を事象とする生存時間解析, 広島医学, 67, 306-310, 2014. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1522825130580504832">CiNii</a></li>
       <li>佐藤裕哉, <strong class="author-highlight">佐藤健一</strong>, 原田結花, 嶋本浩子, 原 憲行, 原田浩徳, 大瀧 慈, 田代 聡: 原爆・被ばく関連資料データベース（新聞記事）のテキスト解析の試み, 広島医学, 67, 406-409, 2014. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1522262180685340288">CiNii</a></li>
       <li>松浦陽子, <strong class="author-highlight">佐藤健一</strong>, 川野徳幸: 長崎の平和観 ―長崎平和宣言頻出単語の解析を通して―, 広島平和科学, 36, 75-100, 2014. <a class="pub-link" href="http://doi.org/10.15027/38054">DOI</a></li>
+      <li>佐藤裕哉, <strong class="author-highlight">佐藤健一</strong>, 原憲行, 布施博之, 原田結花: 広島原爆入市被曝者の移動経路の分析, 長崎医学会雑誌, 89, 240-243, 2014. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520009408611814144">CiNii</a></li>
       <li><strong class="author-highlight">佐藤健一</strong>, 冨田哲治, 大谷敬子, 佐藤裕哉, 原憲行, 川上秀史, 田代聡, 星正治, 大瀧慈: 広島大学原爆被爆者コホートデータにおける壮年期近距離被爆者の死亡危険度について, 長崎医学会雑誌, 89, 234-239, 2014 <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520009408801971584">CiNii</a></li>
       <li>冨田哲治, <strong class="author-highlight">佐藤健一</strong>，大谷敬子，佐藤裕哉，原 憲行，川上秀史，田代 聡，星 正治，大瀧 慈: 広島原爆被爆者における死亡危険度地図の推定範囲拡大の試み, 長崎医学会雑誌, 89, 222-226, 2014. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520009409460717440">CiNii</a></li>
       <li>大谷敬子, 大瀧 慈, 冨田哲治，原 憲行,佐藤裕哉, 星正治，<strong class="author-highlight">佐藤健一</strong>: 広島原爆被爆者における原爆投下直後から5年間での死亡危険度の解明, 長崎医学会雑誌, 89, 227-233, 2014. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520853832228917248">CiNii</a></li>
