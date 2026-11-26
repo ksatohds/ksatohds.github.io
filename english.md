@@ -121,11 +121,11 @@ title: English
   <h2 class="section-title">Publication List (English)</h2>
 
   <ol class="pub-list">
-    <li><strong class="author-highlight">K. Satoh</strong>: Am J Math Manage Sci, 1-21, 2026. <a class="pub-link" href="https://doi.org/10.1080/01966324.2026.2740470">DOI</a> <a class="pub-link" href="https://arxiv.org/abs/2403.05359">arXiv</a></li>
+    <li><strong class="author-highlight">K. Satoh</strong>: Am J Math Manage Sci, 45(3), 243-263, 2026. <a class="pub-link" href="https://doi.org/10.1080/01966324.2026.2740470">DOI</a> <a class="pub-link" href="https://arxiv.org/abs/2403.05359">arXiv</a></li>
 
-    <li>N. Kondo et al.: PLOS ONE, accepted.</li>
+    <li>N. Kondo et al.: PLOS ONE, 21(10), e0358946, 2026. <a class="pub-link" href="https://doi.org/10.1371/journal.pone.0358946">DOI</a></li>
 
-    <li>T. Nakama et al.: Acute Crit Care, 2026. <a class="pub-link" href="https://doi.org/10.4266/acc.000338">DOI</a></li>
+    <li>T. Nakama et al.: Acute Crit Care, 41(3), 550-563, 2026. <a class="pub-link" href="https://doi.org/10.4266/acc.000338">DOI</a></li>
 
     <li><strong class="author-highlight">K. Satoh</strong>: Jpn J Stat Data Sci, 2026. <a class="pub-link" href="https://doi.org/10.1007/s42081-026-00349-x">DOI</a> <a class="pub-link" href="https://arxiv.org/abs/2510.10375">arXiv</a></li>
 
@@ -133,11 +133,11 @@ title: English
 
     <li>T. Nakama et al.: Respir Care, 70(8), 979-986, 2025. <a class="pub-link" href="https://doi.org/10.1089/respcare.12237">DOI</a></li>
 
-    <li>A. Jimura et al.: ERA, Vols. 41 &amp; 42, pp. 3-22.</li>
+    <li>A. Jimura et al.: ERA, Vols. 41 &amp; 42, pp. 3-22, 2025.</li>
 
-    <li>R. Kawabata et al.: Int J Clin Oncol, 29, 1334-1346, 2024. <a class="pub-link" href="https://doi.org/10.1007/s10147-024-02552-w">DOI</a></li>
+    <li>R. Kawabata-Iwakawa et al.: Int J Clin Oncol, 29, 1334-1346, 2024. <a class="pub-link" href="https://doi.org/10.1007/s10147-024-02552-w">DOI</a></li>
 
-    <li>Y. Kuroda et al.: Geriatr Gerontol Int, 24, 221-228, 2024. <a class="pub-link" href="https://doi.org/10.1111/ggi.14794">DOI</a></li>
+    <li>Y. Kuroda et al.: Geriatr Gerontol Int, 24(S1), 221-228, 2024. <a class="pub-link" href="https://doi.org/10.1111/ggi.14794">DOI</a></li>
 
     <li>A. Goto et al.: Lancet Reg Health West Pac, 40, 100946, 2023. <a class="pub-link" href="https://doi.org/10.1016/j.lanwpc.2023.100946">DOI</a></li>
 
@@ -151,25 +151,25 @@ title: English
 
     <li>N. Hara et al.: Mol Brain, 13, 163, 2020. <a class="pub-link" href="https://doi.org/10.1186/s13041-020-00700-7">DOI</a></li>
 
-    <li>H. Toki et al.: Sci Rep, 10, 4074, 2020. <a class="pub-link" href="https://www.nature.com/articles/s41598-020-60999-z">DOI</a></li>
+    <li>H. Toki et al.: Sci Rep, 10, 4074, 2020. <a class="pub-link" href="https://doi.org/10.1038/s41598-020-60999-z">DOI</a></li>
 
     <li>H. Sekiguchi et al.: Am J Emerg Med, 38(7), 1436-1440, 2020. <a class="pub-link" href="https://doi.org/10.1016/j.ajem.2019.11.045">DOI</a></li>
 
     <li>A. Goto et al.: JMA Journal, 3(1), 67-72, 2020. <a class="pub-link" href="https://doi.org/10.31662/jmaj.2019-0031">DOI</a></li>
 
-    <li>H. Obinata et al.: J Lipid Res, 60(11), 1912-1921, 2019. <a class="pub-link" href="https://doi.org/10.1194/jlr.RA119000277">DOI</a></li>
-
     <li>T. Yoshiya et al.: Invest New Drugs, 38, 485-492, 2020. <a class="pub-link" href="https://doi.org/10.1007/s10637-019-00836-x">DOI</a></li>
+
+    <li>H. Obinata et al.: J Lipid Res, 60(11), 1912-1921, 2019. <a class="pub-link" href="https://doi.org/10.1194/jlr.RA119000277">DOI</a></li>
 
     <li>L. Shi et al.: Radiat Res, 190, 424-432, 2018. <a class="pub-link" href="https://doi.org/10.1667/RR14976.1">DOI</a></li>
 
-    <li><strong class="author-highlight">K. Satoh</strong> et al.: Radiat Prot Dosimetry, 180, 346-350, 2018. <a class="pub-link" href="https://doi.org/10.1093/rpd/ncx173">DOI</a></li>
+    <li><strong class="author-highlight">K. Satoh</strong> et al.: Radiat Prot Dosimetry, 180(1-4), 346-350, 2018. <a class="pub-link" href="https://doi.org/10.1093/rpd/ncx173">DOI</a></li>
 
-    <li>A. Hasegawa et al.: J Radiat Res, 59, 2, 83-90, 2018. <a class="pub-link" href="https://doi.org/10.1093/jrr/rry027">DOI</a></li>
+    <li>A. Hasegawa et al.: J Radiat Res, 59(S2), ii83-ii90, 2018. <a class="pub-link" href="https://doi.org/10.1093/jrr/rry027">DOI</a></li>
 
     <li>S. Izumi et al.: Int J Network Distrib Comput, 5, 243-253, 2017. <a class="pub-link" href="https://doi.org/10.2991/ijndc.2017.5.4.6">DOI</a></li>
 
-    <li>H. Watanabe et al.: Am J Hypertens, 31(1), 43-47, 2017. <a class="pub-link" href="https://doi.org/10.1093/ajh/hpx129">DOI</a></li>
+    <li>H. Watanabe et al.: Am J Hypertens, 31(1), 43-47, 2018. <a class="pub-link" href="https://doi.org/10.1093/ajh/hpx129">DOI</a></li>
 
     <li>K. Tanaka et al.: Radiat Environ Med, 6(2) 62-70, 2017. <a class="pub-link" href="https://doi.org/10.51083/radiatenvironmed.6.2_62">DOI</a></li>
 
@@ -177,7 +177,7 @@ title: English
 
     <li>T. Tonda and <strong class="author-highlight">K. Satoh</strong>: J Japan Stat Soc, 47, 1-12, 2017. <a class="pub-link" href="https://doi.org/10.14490/jjss.47.1">DOI</a></li>
 
-    <li>V. Stepanenko et al.: Radiat Environ Biophys, 56(1), 47-54, 2017. <a class="pub-link" href="https://doi.org/10.1007/s00411-016-0676-z">DOI</a></li>
+    <li>V. Stepanenko et al.: Radiat Environ Biophys, 56(1), 47-54, 2017. <a class="pub-link" href="https://doi.org/10.1007/s00411-016-0678-x">DOI</a></li>
 
     <li><strong class="author-highlight">K. Satoh</strong> et al.: Am J Math Manage Sci, 35(4), 353-360, 2016. <a class="pub-link" href="https://doi.org/10.1080/01966324.2016.1215945">DOI</a></li>
 
@@ -197,9 +197,9 @@ title: English
 
     <li>T. Tonda et al.: IPSHU English Research Report Series, Vol. 28, 57-65, 2012. <a class="pub-link" href="https://doi.org/10.15027/33625">DOI</a></li>
 
-    <li>K. Tanaka et al.: J Radiol Prot, 33, 61-70, 2012. <a class="pub-link" href="https://doi.org/10.1088/0952-4746/33/1/61">DOI</a></li>
+    <li>K. Tanaka et al.: J Radiol Prot, 33(1), 61-70, 2013. <a class="pub-link" href="https://doi.org/10.1088/0952-4746/33/1/61">DOI</a></li>
 
-    <li>H. Yanagihara et al.: Linear Algebra Appl, 436, 4329-4341, 2012. <a class="pub-link" href="https://doi.org/10.1016/j.laa.2012.01.018">DOI</a></li>
+    <li>H. Yanagihara et al.: Linear Algebra Appl, 436(11), 4329-4341, 2012. <a class="pub-link" href="https://doi.org/10.1016/j.laa.2012.01.018">DOI</a></li>
 
     <li>T. Tonda et al.: Radiat Environ Biophys, 51(2), 133-141, 2012. <a class="pub-link" href="https://doi.org/10.1007/s00411-012-0402-4">DOI</a></li>
 
@@ -227,9 +227,9 @@ title: English
 
     <li>S. Takaki et al.: Intervirology, 50, 439-446, 2007. <a class="pub-link" href="https://doi.org/10.1159/000114718">DOI</a></li>
 
-    <li>M. Matsuo et al.: J Radiat Res, 47, 219-224, 2006. <a class="pub-link" href="https://doi.org/10.1269/jrr.47.A219">DOI</a></li>
+    <li>M. Matsuo et al.: J Radiat Res, 47(Suppl. A), A219-A224, 2006. <a class="pub-link" href="https://doi.org/10.1269/jrr.47.A219">DOI</a></li>
 
-    <li>Y. Nitta et al.: J Vet Med Sci, 68(7), 2006. <a class="pub-link" href="https://doi.org/10.1292/jvms.68.647">DOI</a></li>
+    <li>Y. Nitta et al.: J Vet Med Sci, 68(7), 647-653, 2006. <a class="pub-link" href="https://doi.org/10.1292/jvms.68.647">DOI</a></li>
 
     <li>M. M. Rahman et al.: Hiroshima J Med Sci, 55(1), 17-28, 2006. <a class="pub-link" href="https://ir.lib.hiroshima-u.ac.jp/00034922">Link</a></li>
 
@@ -239,7 +239,7 @@ title: English
 
     <li>K. Hiyama et al.: Int J Oncol, 27, 87-95, 2005. <a class="pub-link" href="https://doi.org/10.3892/ijo.27.1.87">DOI</a></li>
 
-    <li>F. Yamasaki et al.: Radiology, 235-3, 985-991, 2005. <a class="pub-link" href="https://doi.org/10.1148/radiol.2353031338">DOI</a></li>
+    <li>F. Yamasaki et al.: Radiology, 235(3), 985-991, 2005. <a class="pub-link" href="https://doi.org/10.1148/radiol.2353031338">DOI</a></li>
 
     <li>Y. Nitta et al.: J Radiat Res, 45(2), 245-251, 2004. <a class="pub-link" href="https://doi.org/10.1269/jrr.45.245">DOI</a></li>
 
@@ -249,7 +249,7 @@ title: English
 
     <li><strong class="author-highlight">K. Satoh</strong> et al.: Jpn J Biometrics, 25, 61-67, 2004. <a class="pub-link" href="https://doi.org/10.5691/jjb.25.61">DOI</a></li>
 
-    <li><strong class="author-highlight">K. Satoh</strong> et al.: Commun Stat Comput Simul, 32-1, 179-190, 2003. <a class="pub-link" href="https://doi.org/10.1081/SAC-120013120">DOI</a></li>
+    <li><strong class="author-highlight">K. Satoh</strong> et al.: Commun Stat Comput Simul, 32(1), 179-190, 2003. <a class="pub-link" href="https://doi.org/10.1081/SAC-120013120">DOI</a></li>
 
     <li>H. Kawasaki et al.: Jpn J Clin Oncol, 30, 557-561, 2000. <a class="pub-link" href="https://doi.org/10.1093/jjco/hyd133">DOI</a></li>
 
