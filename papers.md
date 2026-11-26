@@ -187,8 +187,8 @@ title: 論文
       <li>冨田哲治, <strong class="author-highlight">佐藤健一</strong>, 大谷敬子, 佐藤裕哉, 丸山博文, 川上秀史, 星 正治, 大瀧 慈: 広島原爆被爆者コホートにおける被爆時所在地に基づく死亡危険度地図作成の試み, 長崎医学会雑誌, 85, 185-188, 2010. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520290883108483840">CiNii</a></li>
       <li>川野徳幸, <strong class="author-highlight">佐藤健一</strong>, 大瀧 慈: 原爆被爆者は何を伝えたいのか －原爆被爆者の体験記・メッセージの計量解析を通して－, 長崎医学会雑誌, 85, 208-213, 2010. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520853834326772608">CiNii</a></li>
       <li>田中公夫, 香田 淳, <strong class="author-highlight">佐藤健一</strong>: 低線量率放射線長期照射マウスの染色体異常頻度と線量・線量率効果, 放射線生物研究, 44, 312-329, 2009. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520009409343477120">CiNii</a></li>
-      <li>竹内陽子, <strong class="author-highlight">佐藤健一</strong>, 大瀧慈, 早川式彦, 田中英夫, 木村昭郎：原爆被爆者では骨髄異形成症候群（MDS）のリスクが高い, 広島医学, 55, 214-215, 2002.</li>
-      <li><strong class="author-highlight">佐藤健一</strong>, 大瀧 慈, 新田 由美子, 高田 純, 星 正治: 繰り返し測定データに基づく生物学的効果比の区間推定, 広島医学, 51, 439-441, 1998. <a class="pub-link" href="http://www.gentaikyo.or.jp/hibakushaJigyo/kenkyukaiSakuin.html">第38回原子爆弾後障害研究会特集号</a></li>
+      <li>竹内陽子, <strong class="author-highlight">佐藤健一</strong>, 大瀧慈, 早川式彦, 田中英夫, 木村昭郎：原爆被爆者では骨髄異形成症候群（MDS）のリスクが高い, 広島医学, 55, 214-215, 2002. 第42回原子爆弾後障害研究会特集号 <a class="pub-link" href="http://www.gentaikyo.or.jp/hibakushaJigyo/pdf/kenkyukaiSakuin/42.pdf">索引</a></li>
+      <li><strong class="author-highlight">佐藤健一</strong>, 大瀧 慈, 新田 由美子, 高田 純, 星 正治: 繰り返し測定データに基づく生物学的効果比の区間推定, 広島医学, 51, 439-441, 1998. 第38回原子爆弾後障害研究会特集号 <a class="pub-link" href="http://www.gentaikyo.or.jp/hibakushaJigyo/pdf/kenkyukaiSakuin/38.pdf">索引</a></li>
     </ol>
   </div>
 </div>
