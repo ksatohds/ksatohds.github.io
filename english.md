@@ -43,6 +43,7 @@ title: English
     <ul>
       <li><strong class="author-highlight">K. Satoh</strong>: Applying non-negative matrix factorization with covariates to multivariate time series data as a vector autoregression model, Japanese Journal of Statistics and Data Science, 9, 79-97, 2026. <a class="pub-link" href="https://doi.org/10.1007/s42081-025-00314-0">DOI</a></li>
       <li><strong class="author-highlight">K. Satoh</strong>: Applying non-negative matrix factorization with covariates to label matrix for classification, Japanese Journal of Statistics and Data Science, 2026. <a class="pub-link" href="https://doi.org/10.1007/s42081-026-00349-x">DOI</a> <a class="pub-link" href="https://arxiv.org/abs/2510.10375">arXiv</a></li>
+      <li><strong class="author-highlight">K. Satoh</strong>: Applying non-negative matrix factorization with covariates to the longitudinal data as growth curve model, American Journal of Mathematical and Management Sciences, 45(3), 243-263, 2026. <a class="pub-link" href="https://doi.org/10.1080/01966324.2026.2740470">DOI</a> <a class="pub-link" href="https://arxiv.org/abs/2403.05359">arXiv</a></li>
       <li>R package for NMF: nmfkc, officially registered on <a href="https://cran.r-project.org/web/packages/nmfkc/index.html">CRAN</a> (Apr 2026); see also <a href="https://ksatohds.github.io/nmfkc/">https://ksatohds.github.io/nmfkc/</a></li>
     </ul>
   </div>
