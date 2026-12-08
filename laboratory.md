@@ -114,7 +114,7 @@ title: ゼミ
 
   <div class="card card-collab">
     <ul class="pub-list">
-      <li>ひこにゃん班（伊達 優衣，田原 弥，周防 有佑（飯山ゼミ））：<a href="https://www.wakayama-u.ac.jp/dtier/news/2026120700031/">和歌山データサイエンスハッカソン2026</a> 金賞「『回らない』を売れるきっかけに」，和歌山大学主催，2026年12月.</li>
+      <li>伊達 優衣，田原 弥，周防 有佑（飯山ゼミ）：<a href="https://www.wakayama-u.ac.jp/dtier/news/2026120700031/">和歌山データサイエンスハッカソン2026</a> 金賞「『回らない』を売れるきっかけに」，和歌山大学主催，2026年12月.</li>
     </ul>
   </div>
 </div>
