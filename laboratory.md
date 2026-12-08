@@ -110,6 +110,16 @@ title: ゼミ
 </div>
 
 <div class="section">
+  <h2 class="section-title">■受賞</h2>
+
+  <div class="card card-collab">
+    <ul class="pub-list">
+      <li>伊達 優衣，田原 弥，周防 有佑（ひこにゃん班）：<a href="https://www.wakayama-u.ac.jp/dtier/news/2026120700031/">和歌山データサイエンスハッカソン2026</a> 金賞「『回らない』を売れるきっかけに」，和歌山大学主催，2026年12月.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
   <h2 class="section-title">■講義資料</h2>
 
   <div class="card card-course">
