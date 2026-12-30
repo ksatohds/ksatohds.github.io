@@ -152,8 +152,8 @@ description: データを少数のパターンとその割合で読む、非負�
     </table>
     <p lang="ja">テキストの話題の抽出、画像の分類・照合、ファイナンスを含む社会システムの分析に広げています。</p>
     <p lang="en">We also apply it to topic extraction from text, image classification and matching, and the analysis of social systems including finance.</p>
-    <p lang="ja">手法はRパッケージ <a href="https://ksatohds.github.io/nmfkc/">nmfkc</a> で公開しています。<a href="{{ '/papers.html' | relative_url }}">論文</a>もご覧ください。</p>
-    <p lang="en">The methods are available in the R package <a href="https://ksatohds.github.io/nmfkc/">nmfkc</a>. See also the <a href="{{ '/papers.html' | relative_url }}">publications</a>.</p>
+    <p lang="ja">手法はRパッケージ <a href="https://ksatohds.github.io/nmfkc/">nmfkc</a> で公開しています。</p>
+    <p lang="en">The methods are available in the R package <a href="https://ksatohds.github.io/nmfkc/">nmfkc</a>.</p>
   </div>
   <p class="rs-note">[1] <a href="https://doi.org/10.1093/biomet/51.3-4.313">Potthoff &amp; Roy (1964), Biometrika</a>　[2] <a href="https://doi.org/10.5023/jappstat.52.59">佐藤 (2023), 応用統計学</a>　[3] <a href="https://doi.org/10.1145/1150402.1150420">Ding et al. (2006), KDD</a>　[4] <a href="https://papers.nips.cc/paper_files/paper/2000/hash/f9d1152547c0bde01830b7e8bd60024c-Abstract.html">Lee &amp; Seung (2000), NIPS</a></p>
 </div>
