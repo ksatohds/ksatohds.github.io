@@ -146,7 +146,7 @@ title_en: Publications
 </div>
 
 <div class="section">
-  <h2 class="section-title"><span lang="ja">■研究報告・紀要・研究会特集号論文（査読無）　45件</span><span lang="en">Research Reports, Not Peer-Reviewed (45)</span></h2>
+  <h2 class="section-title"><span lang="ja">■研究報告・紀要・研究会特集号論文（査読無）　46件</span><span lang="en">Research Reports, Not Peer-Reviewed (46)</span></h2>
   <p style="font-size:0.9rem; line-height:1.8;">多くは，広島と長崎で交互に開催される「原子爆弾後障害研究会」における報告であり，広島医学・長崎医学会雑誌に収載されています．<a href="http://www.gentaikyo.or.jp/hibakushaJigyo/kenkyukaiSakuin.html">同研究会の索引</a></p>
   <div class="card">
     <ol class="pub-list" reversed>
@@ -189,6 +189,7 @@ title_en: Publications
       <li>平林今日子, <strong class="author-highlight">佐藤健一</strong>, 大瀧 慈, T. Muldagaliyev, K. Apsalikov, 川野徳幸: セミパラチンスク地区住民の核実験に起因する認識構造, 長崎医学会雑誌, 87, 280-285, 2012. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520853833610280576">CiNii</a></li>
       <li><strong class="author-highlight">佐藤健一</strong> : 原爆体験者等健康意識調査における面接調査データの再解析について, 長崎医学会雑誌, 87, 255-260, 2012 <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520290884039124992">CiNii</a></li>
       <li><strong class="author-highlight">佐藤健一</strong>, 冨田哲治, 大谷敬子, 佐藤裕哉, 原　憲行, 丸山博文, 川上秀史, 田代聡, 星正治, 大瀧慈: 広島原爆被爆者における黒い雨降雨地域の死亡危険度について, 長崎医学会雑誌, 87, 186-190, 2012. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520572358824564352">CiNii</a></li>
+      <li>T. Tonda, <strong class="author-highlight">K. Satoh</strong>, K. Otani, Y. Sato, H. Maruyama, H. Kawakami, S. Tashiro, M. Hoshi, M. Ohtaki: Investigation on circular asymmetry of geographical distribution of mortality risk in Hiroshima atomic bomb survivors, IPSHU English Research Report Series, 28, 57-65, 2012. <a class="pub-link" href="https://doi.org/10.15027/33625">DOI</a></li>
       <li>川野徳幸, 大谷敬子, <strong class="author-highlight">佐藤健一</strong>, 冨田哲治, 大瀧慈: 原爆被爆者の不安度における被爆状況依存性について－朝日新聞社アンケート調査に基づく解析－, 広島医学, 63(4), 270-274, 2010. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1523951030411558656">CiNii</a></li>
       <li>冨田哲治, <strong class="author-highlight">佐藤健一</strong>, 大谷敬子, 佐藤裕哉, 丸山博文, 川上秀史, 星 正治, 大瀧 慈: 広島原爆被爆者コホートにおける被爆時所在地に基づく死亡危険度地図作成の試み, 長崎医学会雑誌, 85, 185-188, 2010. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520290883108483840">CiNii</a></li>
       <li>川野徳幸, <strong class="author-highlight">佐藤健一</strong>, 大瀧 慈: 原爆被爆者は何を伝えたいのか －原爆被爆者の体験記・メッセージの計量解析を通して－, 長崎医学会雑誌, 85, 208-213, 2010. <a class="pub-link" href="https://cir.nii.ac.jp/crid/1520853834326772608">CiNii</a></li>
