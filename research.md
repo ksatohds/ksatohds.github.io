@@ -52,12 +52,14 @@ description: データを少数のパターンとその割合で読む、非負�
       <tr><th><img src="{{ 'image/research/x1.png' | relative_url }}" alt="縦棒">縦棒</th><td style="background: rgba(41,128,185,0.46)">0.83</td><td style="background: rgba(41,128,185,0.04)">0.08</td><td style="background: rgba(41,128,185,0.17)">0.30</td><td>0.00</td></tr>
       <tr><th><img src="{{ 'image/research/x2.png' | relative_url }}" alt="横棒">横棒</th><td style="background: rgba(41,128,185,0.09)">0.17</td><td style="background: rgba(41,128,185,0.33)">0.60</td><td>0.00</td><td style="background: rgba(41,128,185,0.13)">0.23</td></tr>
       <tr><th><img src="{{ 'image/research/x3.png' | relative_url }}" alt="四角">四角</th><td>0.00</td><td style="background: rgba(41,128,185,0.18)">0.32</td><td style="background: rgba(41,128,185,0.38)">0.70</td><td style="background: rgba(41,128,185,0.42)">0.77</td></tr>
+      <tr><th>列の和</th><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr>
     </table>
     <div class="rs-text">
       <p>上段の4枚は、いくつかの図形を違う濃さで重ねた画像です。</p>
       <p>NMFに「部品は3種類」とだけ伝えると、混ぜる前の図形（左の列）と、<strong>混ぜた割合</strong>（表の数字）を見つけます。</p>
-      <p>画像1は「縦棒 0.83、横棒 0.17」。225個の点の画像が、3つの数字で読めました。</p>
-      <p class="rs-note">人工データ。割合は線の量（濃さ×点の数）で測り、縦に足すと1になります。</p>
+      <p>式では、データ \(Y\) を部品 \(X\) と係数行列 \(B\) の積で \(Y \approx XB\) と表します。表の数字は、\(B\) を画像（列）ごとに和が1になるようにそろえた割合です。</p>
+      <p>画像1は「縦棒 0.83、横棒 0.17、四角 0.00」。225個の点の画像が、3つの数字で読めました。</p>
+      <p class="rs-note">人工データ。割合は線の量（濃さ×点の数）で測っています。</p>
     </div>
     </div>
   </div>

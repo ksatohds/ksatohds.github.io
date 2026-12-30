@@ -16,6 +16,7 @@ fit <- nmfkc(Y, rank = 3, X.init = "nndsvd", epsilon = 1e-8, maxit = 20000, verb
 true <- cbind(縦棒 = as.vector(bar), 横棒 = as.vector(hor), 四角 = as.vector(sq))
 k <- apply(cor(fit$X, true), 2, which.max)
 stopifnot(length(unique(k)) == 3, diag(cor(fit$X[, k], true)) > 0.99)
+stopifnot(abs(colSums(fit$X) - 1) < 1e-8, abs(sweep(fit$B, 2, colSums(fit$B), "/") - fit$B.prob) < 1e-8)   # 割合＝B の列和を1にした値
 P <- fit$B.prob[k, ]; dimnames(P) <- list(colnames(true), paste0("画像", 1:4)); print(round(P, 2))
 tile <- function(m, mx, f) {   # 1画素を10倍に拡大した白黒の PNG
   png(file.path(out, f), 150, 150); par(mar = rep(0, 4))
