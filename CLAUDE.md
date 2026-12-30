@@ -24,7 +24,7 @@ This is the academic homepage of Kenichi Satoh (佐藤健一), hosted at `https:
 
 ## Key Conventions
 
-- Every page is bilingual: pair `<… lang="ja">` with `<… lang="en">`; CSS hides the other language and the header JA/EN button (`setLang`) switches. The English side is a summary, not a full translation. Titles of Japanese papers, theses and books stay in Japanese on both sides. Set `title` and `title_en` in the front matter. `?lang=en` opens a page in English
+- Every page is bilingual: pair `<… lang="ja">` with `<… lang="en">`; CSS hides the other language and the header JA/EN button (`setLang`) switches. The English side is a summary, not a full translation. Titles of Japanese papers, theses and books stay in Japanese on both sides. `papers.md` shows the same lists in both languages; only its headings differ. Set `title` and `title_en` in the front matter. `?lang=en` opens a page in English
 - Navigation links use `.html` extension (e.g., `/gallery.html`)
 - Image paths use Liquid filter: `{{ 'home/filename.jpg' | relative_url }}`
 - CSS classes for styling: `.card`, `.section-title`, `.pub-list`, `.news-list`, `.timeline`, `.gallery-grid`, etc.
