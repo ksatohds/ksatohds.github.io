@@ -148,25 +148,24 @@ html[lang="en"] [lang="ja"] {
 .lang-toggle {
   display: inline-flex;
   flex: none;
-  margin-left: 12px;
-  border: 1px solid var(--color-border);
+  margin-right: 14px;
+  border: 2px solid #c62828;
   border-radius: 6px;
   overflow: hidden;
 }
 
 .lang-toggle button {
-  background: none;
+  background: var(--color-white);
   border: none;
   padding: 5px 10px;
-  font: 500 0.72rem var(--font-sans);
-  letter-spacing: 0.04em;
-  color: var(--color-text-light);
+  font: 700 0.85rem var(--font-sans);
+  color: #c62828;
   cursor: pointer;
 }
 
 html[lang="ja"] .lang-toggle [data-lang="ja"],
 html[lang="en"] .lang-toggle [data-lang="en"] {
-  background: var(--color-accent);
+  background: #c62828;
   color: #fff;
 }
 
@@ -731,7 +730,7 @@ html[lang="en"] .lang-toggle [data-lang="en"] {
 /* ============================================
    Responsive
    ============================================ */
-@media (min-width: 769px) and (max-width: 860px) {
+@media (min-width: 769px) and (max-width: 900px) {
   .site-nav {
     gap: 0;
   }
@@ -746,12 +745,16 @@ html[lang="en"] .lang-toggle [data-lang="en"] {
     display: flex;
   }
 
-  .lang-toggle {
+  .nav-toggle {
     margin-left: auto;
   }
 
+  .lang-toggle {
+    margin-right: 10px;
+  }
+
   .lang-toggle button {
-    padding: 5px 8px;
+    padding: 5px 7px;
   }
 
   .site-nav {

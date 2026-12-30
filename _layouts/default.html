@@ -30,6 +30,9 @@
 <body>
   <header class="site-header">
     <div class="container">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="ja" aria-label="日本語">JA</button><button type="button" data-lang="en" aria-label="English">EN</button>
+      </div>
       <a href="{{ '/' | relative_url }}" class="site-title">
         <span class="name-ja">Kenichi SATOH</span>
         <span class="affiliation">Faculty of Data Science, Shiga University</span>
@@ -42,9 +45,6 @@
         <a href="{{ '/laboratory.html' | relative_url }}" {% if page.url == '/laboratory.html' %}class="active"{% endif %}><span lang="ja">ゼミ</span><span lang="en">Seminar</span></a>
         <a href="{{ '/cv.html' | relative_url }}" {% if page.url == '/cv.html' %}class="active"{% endif %}><span lang="ja">略歴</span><span lang="en">CV</span></a>
       </nav>
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" data-lang="ja" aria-label="日本語">JA</button><button type="button" data-lang="en" aria-label="English">EN</button>
-      </div>
       <button class="nav-toggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
