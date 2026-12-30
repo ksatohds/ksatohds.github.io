@@ -1,7 +1,10 @@
 ---
 layout: default
-title: 近況
+title: ホーム
+title_en: Home
 ---
+
+<div lang="ja">
 
 <div class="hero">
   <div class="hero-image">
@@ -59,4 +62,50 @@ title: 近況
       <li><span class="news-tag education">教材</span>「<a href="https://www.shiga-u.ac.jp/program/education_support/ds-e-learning/">大学生のためのデータサイエンス（Ⅲ）問題解決編</a>」とりまとめ</li>
     </ul>
   </div>
+</div>
+
+</div>
+
+<div lang="en">
+
+<div class="en-hero">
+  <img src="{{ 'image/c88ccdea44afc2eecacd46729793fbb0.jpg' | relative_url }}" alt="Kenichi Satoh">
+  <div>
+    <h1>Kenichi SATOH, Ph.D.</h1>
+    <h2>Professor</h2>
+    <h3>Assistant to the President</h3>
+    <h3>Associate Dean of Faculty of Data Science</h3>
+    <h3>Shiga University, JAPAN</h3>
+    <p><a href="https://www.ds.shiga-u.ac.jp/">https://www.ds.shiga-u.ac.jp/</a></p>
+    <p><a href="https://www.shiga-u.ac.jp/">https://www.shiga-u.ac.jp/</a></p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">Address</h2>
+
+  <div class="card">
+    <p><a href="https://www.google.com/maps/@35.2790876,136.2441397,17z">Banba 1-1-1, Hikone 522-8522, JAPAN</a></p>
+    <p>Tel: +81-749-27-1067</p>
+    <p>kenichi-satoh _at_ biwako.shiga-u.ac.jp (Please replace _at_ by @)</p>
+    <p><a href="https://orcid.org/0000-0003-4436-9347">ORCID: 0000-0003-4436-9347</a></p>
+    <p><a href="https://scholar.google.com/citations?user=EeXIb3gAAAAJ">Google Scholar</a> | <a href="https://researchmap.jp/read0046045?lang=en">Researchmap</a></p>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">News</h2>
+  <div class="card">
+    <ul class="news-list">
+      <li><span class="news-tag award">Award</span>A Shiga University graduate team including two of our master's students won the Gold Prize at the <a href="https://www.wakayama-u.ac.jp/dtier/news/2026120700031/">Wakayama Data Science Hackathon 2026</a>, Dec 2026</li>
+      <li><span class="news-tag paper">Paper</span>NMF for longitudinal data as a growth curve model, accepted in <a href="https://doi.org/10.1080/01966324.2026.2740470">American Journal of Mathematical and Management Sciences</a>, Sep 2026</li>
+      <li><span class="news-tag paper">Paper</span>Joint work applying NMF to fishery statistics of Lake Biwa (1962-1972), accepted in <a href="https://doi.org/10.1371/journal.pone.0358946">PLOS ONE</a>, Sep 2026</li>
+      <li><span class="news-tag paper">Paper</span>Joint work with the University of the Ryukyus, accepted in <a href="https://www.accjournal.org/">Acute and Critical Care</a>, Jun 2026</li>
+      <li><span class="news-tag paper">Paper</span>NMF for supervised classification, accepted in <a href="https://doi.org/10.1007/s42081-026-00349-x">Japanese Journal of Statistics and Data Science</a>, May 2026</li>
+      <li><span class="news-tag research">Software</span>R package <a href="https://ksatohds.github.io/nmfkc/">nmfkc</a> released on <a href="https://cran.r-project.org/web/packages/nmfkc/index.html">CRAN</a>, Apr 2026</li>
+      <li><span class="news-tag research">Grant</span>Research grant from the Fuji Seal Foundation, Apr 2026</li>
+    </ul>
+  </div>
+</div>
+
 </div>

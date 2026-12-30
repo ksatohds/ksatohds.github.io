@@ -106,6 +106,7 @@ img {
 .site-nav {
   display: flex;
   gap: 4px;
+  margin-left: auto;
 }
 
 .site-nav a {
@@ -136,6 +137,37 @@ img {
 .site-nav .nav-external::after {
   content: " ↗";
   font-size: 0.7em;
+}
+
+/* Bilingual pages: show only the elements of the current language */
+html[lang="ja"] [lang="en"],
+html[lang="en"] [lang="ja"] {
+  display: none !important;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  flex: none;
+  margin-left: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.lang-toggle button {
+  background: none;
+  border: none;
+  padding: 5px 10px;
+  font: 500 0.72rem var(--font-sans);
+  letter-spacing: 0.04em;
+  color: var(--color-text-light);
+  cursor: pointer;
+}
+
+html[lang="ja"] .lang-toggle [data-lang="ja"],
+html[lang="en"] .lang-toggle [data-lang="en"] {
+  background: var(--color-accent);
+  color: #fff;
 }
 
 /* Mobile nav toggle */
@@ -344,6 +376,20 @@ img {
   color: var(--color-primary);
 }
 
+/* Books: cover on the left */
+.book-list li {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.book-list img {
+  flex: none;
+  width: 84px;
+  border-radius: 4px;
+  box-shadow: var(--shadow-sm);
+}
+
 /* ============================================
    CV Timeline
    ============================================ */
@@ -501,18 +547,19 @@ img {
 }
 
 /* ============================================
-   English Page
+   English Home
    ============================================ */
 .en-hero {
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 200px 1fr;
   gap: 32px;
   align-items: start;
   margin-bottom: 40px;
 }
 
 .en-hero img {
-  width: 100%;
+  width: 200px;
+  max-height: none;
   border-radius: 12px;
   box-shadow: var(--shadow-md);
 }
@@ -685,14 +732,26 @@ img {
    Responsive
    ============================================ */
 @media (min-width: 769px) and (max-width: 860px) {
+  .site-nav {
+    gap: 0;
+  }
+
   .site-nav a {
-    padding: 6px 9px;
+    padding: 6px 6px;
   }
 }
 
 @media (max-width: 768px) {
   .nav-toggle {
     display: flex;
+  }
+
+  .lang-toggle {
+    margin-left: auto;
+  }
+
+  .lang-toggle button {
+    padding: 5px 8px;
   }
 
   .site-nav {

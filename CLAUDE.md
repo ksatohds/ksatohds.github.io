@@ -13,17 +13,18 @@ This is the academic homepage of Kenichi Satoh (佐藤健一), hosted at `https:
 - `_layouts/default.html` — Shared layout with navigation, header, footer
 - `assets/css/style.css` — All styles (responsive, card-based design)
 - Content pages (Markdown with embedded HTML):
-  - `index.md` — 近況 (News/Home)
-  - `gallery.md` — 展示 (Gallery/Showcase)
-  - `research.md` — 研究 (Research; KaTeX formulas, figures and numbers from `image/make_research_figs.R`)
-  - `laboratory.md` — ゼミ (Seminar/Lab)
-  - `cv.md` — 略歴 (CV/Biography)
-  - `papers.md` — 論文 (Publications, ~110 papers)
-  - `english.md` — English version
+  - `index.md` — ホーム / Home (profile, contact, news)
+  - `research.md` — 研究 / Research (KaTeX formulas, figures and numbers from `image/make_research_figs.R`)
+  - `papers.md` — 論文 / Publications (books, papers, talks)
+  - `software.md` — ソフト / Software (R packages, HTML apps)
+  - `laboratory.md` — ゼミ / Seminar
+  - `cv.md` — 略歴 / CV
+  - `english.md`, `gallery.md` — redirects only (`_layouts/redirect.html`), kept for old links
 - Image directories: `home/`, `gallery/`, `English/`, `Laboratory/`, `c-v/`
 
 ## Key Conventions
 
+- Every page is bilingual: pair `<… lang="ja">` with `<… lang="en">`; CSS hides the other language and the header JA/EN button (`setLang`) switches. The English side is a summary, not a full translation. Titles of Japanese papers, theses and books stay in Japanese on both sides. Set `title` and `title_en` in the front matter. `?lang=en` opens a page in English
 - Navigation links use `.html` extension (e.g., `/gallery.html`)
 - Image paths use Liquid filter: `{{ 'home/filename.jpg' | relative_url }}`
 - CSS classes for styling: `.card`, `.section-title`, `.pub-list`, `.news-list`, `.timeline`, `.gallery-grid`, etc.

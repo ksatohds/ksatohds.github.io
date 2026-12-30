@@ -1,20 +1,24 @@
 ---
 layout: default
 title: 略歴
+title_en: CV
 ---
 
 <div class="section">
-  <h2 class="section-title">略歴</h2>
+  <h2 class="section-title"><span lang="ja">略歴</span><span lang="en">Curriculum Vitae</span></h2>
 
   <div class="card" style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start;">
     <div style="flex: 0 0 auto;">
       <img src="{{ 'image/c5c94d16fd47f40c566739f70009a821.jpg' | relative_url }}" alt="佐藤健一" class="photo-card">
     </div>
     <div style="flex: 1 1 300px;">
-      <p>佐藤　健一(さとうけんいち) 滋賀大学学長補佐，データサイエンス学部副学部長・教授．広島大学大学院 理学研究科 数学専攻修了．博士（理学）．広島大学原爆放射線医科学研究所准教授を経て現職．専門は統計学．査読付原著論文96編．応用統計学会学会賞（優秀論文賞）を3度受賞．NHK歴史探偵ほかに6回出演．</p>
+      <p lang="ja">佐藤　健一(さとうけんいち) 滋賀大学学長補佐，データサイエンス学部副学部長・教授．広島大学大学院 理学研究科 数学専攻修了．博士（理学）．広島大学原爆放射線医科学研究所准教授を経て現職．専門は統計学．査読付原著論文96編．応用統計学会学会賞（優秀論文賞）を3度受賞．NHK歴史探偵ほかに6回出演．</p>
+      <p lang="en"><strong>Kenichi SATOH, Ph.D.</strong> Assistant to the President, Shiga University; Professor and Associate Dean, Faculty of Data Science. Studied mathematics at Hiroshima University, and was Associate Professor at its Research Institute for Radiation Biology and Medicine before joining Shiga University in 2019. Field: statistics. More than 90 peer-reviewed papers, three JSAS Best Paper Awards, and six appearances on NHK history programs.</p>
     </div>
   </div>
 </div>
+
+<div lang="ja">
 
 <div class="section">
   <h2 class="section-title">■研究歴</h2>
@@ -191,4 +195,91 @@ title: 略歴
     <li><span class="grant-year">平成24-26年</span> 基盤研究(A)「若齢期放射線被曝による晩発障害に関する社会医学的研究」(研究代表者：大瀧慈，広島大学)</li>
     <li><span class="grant-year">平成21-23年</span> 基盤研究(A)「原爆被爆者の後障害に関する社会医学的研究」(研究代表者：大瀧慈，広島大学)</li>
   </ul>
+</div>
+
+</div>
+
+<div lang="en">
+
+<div class="section">
+  <h2 class="section-title">Work Experience</h2>
+
+  <div class="card">
+    <div class="timeline">
+      <div class="year">
+        <span>Oct 2026 - Mar 2027</span>
+        <p>Assistant to the President, Shiga University (concurrent)</p>
+      </div>
+      <div class="year">
+        <span>Apr 2026 - Present</span>
+        <p>Director, <a href="https://www.ohmi-dsi.jp/">OHMI Data Science Initiative</a> (General Incorporated Association; concurrent)</p>
+      </div>
+      <div class="year">
+        <span>Apr 2023 - Present</span>
+        <p>Associate Dean, Faculty of Data Science, Shiga University (concurrent)</p>
+      </div>
+      <div class="year">
+        <span>Apr 2021 - Present</span>
+        <p>Professor, Faculty of Data Science, Shiga University</p>
+      </div>
+      <div class="year">
+        <span>Apr 2019 - Present</span>
+        <p>Professor, The Center for Data Science Education and Research, Shiga University</p>
+      </div>
+      <div class="year">
+        <span>Jan 2010 - Mar 2019</span>
+        <p>Associate Professor, <a href="https://www.hiroshima-u.ac.jp/en/rbm">Research Institute for Radiation Biology and Medicine</a>, Hiroshima University</p>
+      </div>
+      <div class="year">
+        <span>Dec 2006 - Oct 2007</span>
+        <p>Visiting Researcher, <a href="https://www.unsw.edu.au/">School of Mathematics and Statistics, UNSW</a>, Australia</p>
+      </div>
+      <div class="year">
+        <span>Jun - Nov 2001</span>
+        <p>Visiting Researcher, <a href="https://mrc.ukri.org/">MRC Harwell Institute</a>, Medical Research Council, U.K. (dispatched as an Overseas Research Fellow of MEXT, Japan)</p>
+      </div>
+      <div class="year">
+        <span>Jun 1999</span>
+        <p>Ph.D. from Prof. Yasunori FUJIKOSHI at Hiroshima University</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">Awards</h2>
+
+  <div class="card">
+    <ul class="award-list">
+      <li>Best Teacher Award, Faculty of Data Science, Shiga University (1st, Spring 2025)</li>
+      <li>JSAS Best Paper Award 2023</li>
+      <li>Best Paper Award, BCD 2017</li>
+      <li>JSAS Best Paper Award 2015</li>
+      <li>JSAS Best Paper Award 2010</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">Professional Service</h2>
+
+  <div class="card">
+    <ul>
+      <li>Councillor (Tokai-Kinki District), <a href="https://www.applstat.gr.jp/about/organization/trustees/">Japanese Society of Applied Statistics (JSAS)</a>, 2026-2027</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">Research Grants</h2>
+
+  <div class="card">
+    <ul>
+      <li>2026: Fuji Seal Foundation research grant (principal investigator), on NMF with random Fourier features for exploring new packaging materials</li>
+      <li>2022-2026: KAKENHI Grant-in-Aid for Scientific Research (C) 22K11930 (principal investigator), on varying coefficients in NMF for spatio-temporal data</li>
+      <li>Co-investigator of KAKENHI projects on <em>The Canterbury Tales</em>, Japanese historical signatures (<em>kaō</em>), inorganic materials, urban change, and the Semipalatinsk nuclear test site</li>
+    </ul>
+  </div>
+</div>
+
 </div>

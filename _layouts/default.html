@@ -5,6 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
+  <script>
+    // Display language: ?lang= > last choice > browser language (search robots get Japanese)
+    (function () {
+      var root = document.documentElement, titles = { ja: document.title, en: {{ page.title_en | default: page.title | jsonify }} + ' | Kenichi Satoh' };
+      function saved() { try { return localStorage.getItem('site-lang'); } catch (e) { return null; } }
+      window.setLang = function (lang) {
+        root.lang = lang;
+        document.title = titles[lang];
+        try { localStorage.setItem('site-lang', lang); } catch (e) {}
+      };
+      var q = /[?&]lang=(ja|en)\b/.exec(location.search), s = saved();
+      if (q) setLang(q[1]);
+      else if (s === 'ja' || s === 'en') setLang(s);
+      else if (!/^ja/i.test(navigator.language || 'ja') && !/bot|crawl|spider/i.test(navigator.userAgent)) { root.lang = 'en'; document.title = titles.en; }
+      window.addEventListener('pageshow', function (e) { if (e.persisted && saved()) setLang(saved()); });
+    })();
+  </script>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,19 +34,20 @@
         <span class="name-ja">Kenichi SATOH</span>
         <span class="affiliation">Faculty of Data Science, Shiga University</span>
       </a>
-      <button class="nav-toggle" aria-label="メニューを開く">
+      <nav class="site-nav">
+        <a href="{{ '/' | relative_url }}" {% if page.url == '/' or page.url == '/index.html' %}class="active"{% endif %}><span lang="ja">ホーム</span><span lang="en">Home</span></a>
+        <a href="{{ '/research.html' | relative_url }}" {% if page.url == '/research.html' %}class="active"{% endif %}><span lang="ja">研究</span><span lang="en">Research</span></a>
+        <a href="{{ '/papers.html' | relative_url }}" {% if page.url == '/papers.html' %}class="active"{% endif %}><span lang="ja">論文</span><span lang="en">Publications</span></a>
+        <a href="{{ '/software.html' | relative_url }}" {% if page.url == '/software.html' %}class="active"{% endif %}><span lang="ja">ソフト</span><span lang="en">Software</span></a>
+        <a href="{{ '/laboratory.html' | relative_url }}" {% if page.url == '/laboratory.html' %}class="active"{% endif %}><span lang="ja">ゼミ</span><span lang="en">Seminar</span></a>
+        <a href="{{ '/cv.html' | relative_url }}" {% if page.url == '/cv.html' %}class="active"{% endif %}><span lang="ja">略歴</span><span lang="en">CV</span></a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="ja" aria-label="日本語">JA</button><button type="button" data-lang="en" aria-label="English">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
-      <nav class="site-nav">
-        <a href="{{ '/' | relative_url }}" {% if page.url == '/' or page.url == '/index.html' %}class="active"{% endif %}>近況</a>
-        <a href="{{ '/gallery.html' | relative_url }}" {% if page.url == '/gallery.html' %}class="active"{% endif %}>展示</a>
-        <a href="{{ '/research.html' | relative_url }}" {% if page.url == '/research.html' %}class="active"{% endif %}>研究</a>
-        <a href="{{ '/laboratory.html' | relative_url }}" {% if page.url == '/laboratory.html' %}class="active"{% endif %}>ゼミ</a>
-        <a href="{{ '/cv.html' | relative_url }}" {% if page.url == '/cv.html' %}class="active"{% endif %}>略歴</a>
-        <a href="{{ '/papers.html' | relative_url }}" {% if page.url == '/papers.html' %}class="active"{% endif %}>論文</a>
-        <a href="{{ '/english.html' | relative_url }}" {% if page.url == '/english.html' %}class="active"{% endif %}>English</a>
-        <a href="{{ '/software.html' | relative_url }}" {% if page.url == '/software.html' %}class="active"{% endif %}>Software</a>
-      </nav>
     </div>
   </header>
 
@@ -49,6 +67,12 @@
     document.querySelector('.nav-toggle').addEventListener('click', function() {
       document.querySelector('.site-nav').classList.toggle('open');
       this.classList.toggle('open');
+    });
+    document.querySelector('.lang-toggle').addEventListener('click', function(e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      setLang(b.dataset.lang);
+      if (/[?&]lang=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash);
     });
   </script>
   <script data-goatcounter="https://ksatohds.goatcounter.com/count"
