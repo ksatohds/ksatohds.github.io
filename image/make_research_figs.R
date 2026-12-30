@@ -23,7 +23,9 @@ tile <- function(m, mx, f) {   # 1画素を10倍に拡大した白黒の PNG
   plot(NA, xlim = 0:1, ylim = 0:1, xaxs = "i", yaxs = "i", axes = FALSE, ann = FALSE)
   rasterImage(as.raster(matrix(gray(1 - pmin(m / mx, 1)), n)), 0, 0, 1, 1, interpolate = FALSE); dev.off() }
 for (i in 1:4) tile(photos[[i]], max(Y), sprintf("y%d.png", i))
-for (j in 1:3) { x <- fit$X[, k[j]]; tile(matrix(x, n), max(x), sprintf("x%d.png", j)) }
+for (i in 1:4) for (j in 1:3) if (P[j, i] >= 0.005)   # 画像 i の中の部品 j（実際の濃さ）。足すと元の画像になる
+  tile(matrix(fit$X[, k[j]] * fit$B[k[j], i], n), max(Y), sprintf("c%d%d.png", i, j))
+cat("当てはめと元の画像の差（最大）", round(max(abs(fit$X %*% fit$B - Y)), 3), "\n")
 
 ## 2) 買った＝1、まだ買っていない＝0。おすすめ度＝当てはめた値（買っていない商品だけを読む）
 B <- matrix(c(1,1,1,0,0,0, 0,0,0,1,1,1, 1,1,0,0,0,0, 0,0,0,1,0,1, 1,0,1,0,1,0, 0,1,0,1,1,1), 6, byrow = TRUE,

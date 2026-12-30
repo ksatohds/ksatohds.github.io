@@ -11,25 +11,32 @@ description: データを少数のパターンとその割合で読む、非負�
   .rs-table th { background: #f4f7fa; color: var(--color-primary); font-weight: 600; }
   .rs-table tr.me td { background: var(--color-accent-light); font-weight: 600; }
   .rs-table.left td, .rs-table.left th { text-align: left; }
-  .rs-table img { display: block; width: 58px; height: 58px; border-radius: 0; border: 1px solid #aab4be; margin: 0 auto; }
   .rs-table .rec { color: #c62828; font-weight: 700; }
   .rs-bar { display: flex; width: 90px; height: 12px; margin: 0 auto 2px; }
   .rs-bar i { display: block; background: #4682b4; }
   .rs-bar i:first-child { background: #ff6347; }
   .rs-key { display: inline-block; width: 10px; height: 10px; margin-right: 3px; }
+  .rs-mixes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 22px 40px; margin: 18px 0; }
+  .rs-eq { display: flex; align-items: flex-start; gap: 8px; }
+  .rs-eq > b { line-height: 64px; color: var(--color-text-light); }
+  .rs-eq figure { text-align: center; font-size: 0.8rem; line-height: 1.35; }
+  .rs-mix img { display: block; width: 64px; height: 64px; border-radius: 0; border: 1px solid #aab4be; margin-bottom: 3px; }
+  .rs-eq strong { font-size: 1.05rem; }
+  .rs-eq .p1 { color: #157a5c; } .rs-eq .p2 { color: #b84e00; } .rs-eq .p3 { color: #5f5aa2; }
+  .rs-share { display: flex; height: 10px; margin-top: 6px; }
+  .rs-share .p1 { background: #157a5c; } .rs-share .p2 { background: #b84e00; } .rs-share .p3 { background: #5f5aa2; }
   .rs-note { font-size: 0.78rem; color: var(--color-text-light); }
   .rs-math { overflow-x: auto; overflow-y: hidden; }
   .rs-pair { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 48px; }
   .rs-table.cmp td + td, .rs-table tr > th:first-child { white-space: nowrap; }
   .rs-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
-  .rs-text { flex: 1 1 300px; }
-  .rs-text p + p { margin-top: 8px; }
   .rs-shape { flex: 0 1 400px; min-width: 0; font-family: var(--font-sans); }
   @media (max-width: 600px) {
     .research .card { padding: 18px 14px; }
     .rs-table { font-size: 0.8rem; }
     .rs-table th, .rs-table td { padding: 5px 4px; }
-    .rs-table img { width: 44px; height: 44px; }
+    .rs-mix img { width: 50px; height: 50px; }
+    .rs-eq { gap: 5px; }
     .rs-table th.v span { writing-mode: vertical-rl; }
     .rs-bar { width: 64px; }
     .rs-pair .katex-display { margin: 0.4em 0; }
@@ -46,22 +53,15 @@ description: データを少数のパターンとその割合で読む、非負�
 <div class="section">
   <h2 class="section-title">1. パターンと割合で読む</h2>
   <div class="card card-research">
-    <div class="rs-row">
-    <table class="rs-table">
-      <tr><th>部品</th><th><img src="{{ 'image/research/y1.png' | relative_url }}" alt="画像1">画像1</th><th><img src="{{ 'image/research/y2.png' | relative_url }}" alt="画像2">画像2</th><th><img src="{{ 'image/research/y3.png' | relative_url }}" alt="画像3">画像3</th><th><img src="{{ 'image/research/y4.png' | relative_url }}" alt="画像4">画像4</th></tr>
-      <tr><th><img src="{{ 'image/research/x1.png' | relative_url }}" alt="縦棒">縦棒</th><td style="background: rgba(41,128,185,0.46)">0.83</td><td style="background: rgba(41,128,185,0.04)">0.08</td><td style="background: rgba(41,128,185,0.17)">0.30</td><td>0.00</td></tr>
-      <tr><th><img src="{{ 'image/research/x2.png' | relative_url }}" alt="横棒">横棒</th><td style="background: rgba(41,128,185,0.09)">0.17</td><td style="background: rgba(41,128,185,0.33)">0.60</td><td>0.00</td><td style="background: rgba(41,128,185,0.13)">0.23</td></tr>
-      <tr><th><img src="{{ 'image/research/x3.png' | relative_url }}" alt="四角">四角</th><td>0.00</td><td style="background: rgba(41,128,185,0.18)">0.32</td><td style="background: rgba(41,128,185,0.38)">0.70</td><td style="background: rgba(41,128,185,0.42)">0.77</td></tr>
-      <tr><th>列の和</th><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr>
-    </table>
-    <div class="rs-text">
-      <p>上段の4枚は、いくつかの図形を違う濃さで重ねた画像です。</p>
-      <p>NMFに「部品は3種類」とだけ伝えると、混ぜる前の図形（左の列）と、<strong>混ぜた割合</strong>（表の数字）を見つけます。</p>
-      <p>式では、データ \(Y\) を部品 \(X\) と係数行列 \(B\) の積で \(Y \approx XB\) と表します。表の数字は、\(B\) を画像（列）ごとに和が1になるようにそろえた割合です。</p>
-      <p>画像1は「縦棒 0.83、横棒 0.17、四角 0.00」。225個の点の画像が、3つの数字で読めました。</p>
-      <p class="rs-note">人工データ。割合は線の量（濃さ×点の数）で測っています。</p>
+    <p>下の「画像1」から「画像4」は、いくつかの図形を重ねて作りました。NMFは、この4枚を見ただけで、重なっていた<strong>3つの図形</strong>と<strong>混ざり具合</strong>を見つけます。</p>
+    <div class="rs-mixes">
+      <div class="rs-mix"><div class="rs-eq"><figure><img src="{{ 'image/research/y1.png' | relative_url }}" alt="画像1"><figcaption>画像1</figcaption></figure><b>＝</b><figure class="p1"><img src="{{ 'image/research/c11.png' | relative_url }}" alt="縦棒"><figcaption>縦棒<br><strong>83%</strong></figcaption></figure><b>＋</b><figure class="p2"><img src="{{ 'image/research/c12.png' | relative_url }}" alt="横棒"><figcaption>横棒<br><strong>17%</strong></figcaption></figure></div><div class="rs-share"><i class="p1" style="width:83%"></i><i class="p2" style="width:17%"></i></div></div>
+      <div class="rs-mix"><div class="rs-eq"><figure><img src="{{ 'image/research/y2.png' | relative_url }}" alt="画像2"><figcaption>画像2</figcaption></figure><b>＝</b><figure class="p1"><img src="{{ 'image/research/c21.png' | relative_url }}" alt="縦棒"><figcaption>縦棒<br><strong>8%</strong></figcaption></figure><b>＋</b><figure class="p2"><img src="{{ 'image/research/c22.png' | relative_url }}" alt="横棒"><figcaption>横棒<br><strong>60%</strong></figcaption></figure><b>＋</b><figure class="p3"><img src="{{ 'image/research/c23.png' | relative_url }}" alt="四角"><figcaption>四角<br><strong>32%</strong></figcaption></figure></div><div class="rs-share"><i class="p1" style="width:8%"></i><i class="p2" style="width:60%"></i><i class="p3" style="width:32%"></i></div></div>
+      <div class="rs-mix"><div class="rs-eq"><figure><img src="{{ 'image/research/y3.png' | relative_url }}" alt="画像3"><figcaption>画像3</figcaption></figure><b>＝</b><figure class="p1"><img src="{{ 'image/research/c31.png' | relative_url }}" alt="縦棒"><figcaption>縦棒<br><strong>30%</strong></figcaption></figure><b>＋</b><figure class="p3"><img src="{{ 'image/research/c33.png' | relative_url }}" alt="四角"><figcaption>四角<br><strong>70%</strong></figcaption></figure></div><div class="rs-share"><i class="p1" style="width:30%"></i><i class="p3" style="width:70%"></i></div></div>
+      <div class="rs-mix"><div class="rs-eq"><figure><img src="{{ 'image/research/y4.png' | relative_url }}" alt="画像4"><figcaption>画像4</figcaption></figure><b>＝</b><figure class="p2"><img src="{{ 'image/research/c42.png' | relative_url }}" alt="横棒"><figcaption>横棒<br><strong>23%</strong></figcaption></figure><b>＋</b><figure class="p3"><img src="{{ 'image/research/c43.png' | relative_url }}" alt="四角"><figcaption>四角<br><strong>77%</strong></figcaption></figure></div><div class="rs-share"><i class="p2" style="width:23%"></i><i class="p3" style="width:77%"></i></div></div>
     </div>
-    </div>
+    <p>カフェオレを「コーヒー6割、ミルク4割」と言うように、画像1は「縦棒83%、横棒17%」と言えます。複雑に見えるデータも、<strong>少数のパターンとその割合</strong>にすると、ぐっと分かりやすくなります。</p>
+    <p class="rs-note">人工データ。NMFには「図形は3種類」とだけ伝えました。割合は線の量で測っています。</p>
   </div>
 </div>
 
@@ -115,7 +115,7 @@ description: データを少数のパターンとその割合で読む、非負�
     <div class="rs-math">\[ \frac{\partial J}{\partial \Theta}=2\left(X^\top X\Theta AA^\top-X^\top YA^\top\right) \]</div>
     <p><strong>更新式</strong>　勾配降下 \(\Theta-\eta\odot\partial J/\partial\Theta\) の歩幅を \(\eta=\Theta\oslash(2X^\top X\Theta AA^\top)\) に選ぶと、引き算が消えて<strong>比をかけるだけ</strong>になります。\(X\) も同様です（\(B=\Theta A\)）。</p>
     <div class="rs-math rs-pair"><div>\[ \Theta\leftarrow\Theta\odot\frac{X^\top YA^\top}{X^\top X\Theta AA^\top} \]</div><div>\[ X\leftarrow X\odot\frac{YB^\top}{XBB^\top} \]</div></div>
-    <p>非負の比をかけるので非負のまま保たれ、\(J\) は増えません <a href="https://papers.nips.cc/paper_files/paper/2000/hash/f9d1152547c0bde01830b7e8bd60024c-Abstract.html">[4]</a>。\(X\) の列の和を1にそろえると、\(B\) の列の比が「割合」になります。</p>
+    <p>非負の比をかけるので非負のまま保たれ、\(J\) は増えません <a href="https://papers.nips.cc/paper_files/paper/2000/hash/f9d1152547c0bde01830b7e8bd60024c-Abstract.html">[4]</a>。\(X\) の列の和を1にそろえ、\(B\) も列ごとに和を1にすると、1節の「割合」になります。</p>
     <p class="rs-note">\(\odot\)、\(\oslash\) と分数は要素ごとの計算。</p>
   </div>
 </div>
