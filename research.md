@@ -162,7 +162,7 @@ description: データを少数のパターンとその割合で読む、非負�
   <h2 class="section-title"><span lang="ja">5. 研究歴と共同研究</span><span lang="en">5. Background and Collaborations</span></h2>
   <div class="card card-history">
     <p lang="ja"><span class="lab-tag history">研究経歴</span><a href="https://www.hiroshima-u.ac.jp/sci/research/listsuugakuka">数学科</a>で統計を学んで<a href="https://www.hiroshima-u.ac.jp/rbm">医学研究所</a>で20年ほど様々なデータを扱う一方で、数理統計的な研究としてモデル選択規準や成長曲線モデルなどの手法の開発をしてきました。</p>
-    <p lang="en"><span class="lab-tag history">Background</span>After studying statistics in a department of mathematics, I worked with many kinds of data at a <a href="https://www.hiroshima-u.ac.jp/en/rbm">medical research institute</a> for about 20 years, while developing methods such as model selection criteria and growth curve models.</p>
+    <p lang="en"><span class="lab-tag history">Background</span>After studying statistics in a <a href="https://www.hiroshima-u.ac.jp/sci/research/listsuugakuka">department of mathematics</a>, I worked with many kinds of data at a <a href="https://www.hiroshima-u.ac.jp/rbm">medical research institute</a> for about 20 years, while developing methods in mathematical statistics such as model selection criteria and growth curve models.</p>
   </div>
   <div class="card card-collab">
     <p lang="ja"><span class="lab-tag collab">企業連携</span>社会人向けセミナーをはじめ、商品の購買確率や同時購買傾向、不良品の要因探索、自治体の人口動態予測、離職までの期間の要因分析（生存時間解析）、就職の志望理由解析、事故予兆検知、バッテリーの劣化予測、などを担当しました。</p>
@@ -170,20 +170,7 @@ description: データを少数のパターンとその割合で読む、非負�
   </div>
   <div class="card card-data">
     <p lang="ja"><span class="lab-tag data">共同研究</span>分野横断的に、<a href="https://www.ryudai-igakubu-hokengakka.com/laboratory/nu6/">琉球大学保健学科</a>と臨床データの統計解析やアンケートのテキスト解析、<a href="https://www.hiroshima-u.ac.jp/bungaku/research/staff/ohno_hideshi">広島大学文学部</a>と英文テキスト比較、<a href="https://www.hi.u-tokyo.ac.jp/">東京大学史料編纂所</a>と花押画像の分類、<a href="https://glass1.net/">教育学部</a>とガラスの組成から物性の予測、<a href="https://takaakiaokiwork.github.io/">データサイエンス学部</a>とODデータなども扱っています。<a href="https://www.nhk.jp/p/rekishi-tantei/ts/VR22V15XWL/">NHKの歴史番組</a>に何度かテキスト解析の取材協力をしています。</p>
-    <p lang="en"><span class="lab-tag data">Academia</span>Clinical data and survey texts with the <a href="https://www.ryudai-igakubu-hokengakka.com/laboratory/nu6/">University of the Ryukyus</a>, comparison of English texts with <a href="https://www.hiroshima-u.ac.jp/bungaku/research/staff/ohno_hideshi">Hiroshima University</a>, classification of historical signatures (<em>kaō</em>) with the <a href="https://www.hi.u-tokyo.ac.jp/">Historiographical Institute, the University of Tokyo</a>, and, within Shiga University, <a href="https://glass1.net/">properties of glass</a> and <a href="https://takaakiaokiwork.github.io/">origin-destination data</a>. I have also helped <a href="https://www.nhk.jp/p/rekishi-tantei/ts/VR22V15XWL/">NHK history programs</a> with text analysis.</p>
-  </div>
-</div>
-
-<div class="section" lang="en">
-  <h2 class="section-title">Our Ongoing Research</h2>
-
-  <div class="card">
-    <ul>
-      <li><strong class="author-highlight">K. Satoh</strong>: Applying non-negative matrix factorization with covariates to multivariate time series data as a vector autoregression model, Japanese Journal of Statistics and Data Science, 9, 79-97, 2026. <a class="pub-link" href="https://doi.org/10.1007/s42081-025-00314-0">DOI</a></li>
-      <li><strong class="author-highlight">K. Satoh</strong>: Applying non-negative matrix factorization with covariates to label matrix for classification, Japanese Journal of Statistics and Data Science, 2026. <a class="pub-link" href="https://doi.org/10.1007/s42081-026-00349-x">DOI</a> <a class="pub-link" href="https://arxiv.org/abs/2510.10375">arXiv</a></li>
-      <li><strong class="author-highlight">K. Satoh</strong>: Applying non-negative matrix factorization with covariates to the longitudinal data as growth curve model, American Journal of Mathematical and Management Sciences, 45(3), 243-263, 2026. <a class="pub-link" href="https://doi.org/10.1080/01966324.2026.2740470">DOI</a> <a class="pub-link" href="https://arxiv.org/abs/2403.05359">arXiv</a></li>
-      <li>R package for NMF: nmfkc, officially registered on <a href="https://cran.r-project.org/web/packages/nmfkc/index.html">CRAN</a> (Apr 2026); see also <a href="https://ksatohds.github.io/nmfkc/">https://ksatohds.github.io/nmfkc/</a></li>
-    </ul>
+    <p lang="en"><span class="lab-tag data">Academia</span>Across fields: statistical analysis of clinical data and text analysis of surveys with the <a href="https://www.ryudai-igakubu-hokengakka.com/laboratory/nu6/">School of Health Sciences, University of the Ryukyus</a>; comparison of English texts with the <a href="https://www.hiroshima-u.ac.jp/bungaku/research/staff/ohno_hideshi">School of Letters, Hiroshima University</a>; classification of images of historical signatures (<em>kaō</em>) with the <a href="https://www.hi.u-tokyo.ac.jp/">Historiographical Institute, the University of Tokyo</a>; prediction of the properties of glass from its composition with the <a href="https://glass1.net/">Faculty of Education</a>; and origin-destination data with the <a href="https://takaakiaokiwork.github.io/">Faculty of Data Science</a>. I have also helped <a href="https://www.nhk.jp/p/rekishi-tantei/ts/VR22V15XWL/">NHK history programs</a> several times with text analysis.</p>
   </div>
 </div>
 

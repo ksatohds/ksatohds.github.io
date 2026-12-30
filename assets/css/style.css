@@ -552,45 +552,6 @@ html[lang="en"] .lang-toggle [data-lang="en"] {
 }
 
 /* ============================================
-   English Home
-   ============================================ */
-.en-hero {
-  display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 32px;
-  align-items: start;
-  margin-bottom: 40px;
-}
-
-.en-hero img {
-  width: 200px;
-  max-height: none;
-  border-radius: 12px;
-  box-shadow: var(--shadow-md);
-}
-
-.en-hero h1 {
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--color-primary);
-  margin-bottom: 4px;
-}
-
-.en-hero h2 {
-  font-size: 1rem;
-  font-weight: 500;
-  color: var(--color-text-light);
-  margin-bottom: 2px;
-}
-
-.en-hero h3 {
-  font-size: 0.9rem;
-  font-weight: 400;
-  color: var(--color-text-light);
-  margin-bottom: 16px;
-}
-
-/* ============================================
    Award List
    ============================================ */
 .award-list {
@@ -788,10 +749,6 @@ html[lang="en"] .lang-toggle [data-lang="en"] {
     grid-template-columns: 1fr;
     gap: 20px;
     padding: 20px;
-  }
-
-  .en-hero {
-    grid-template-columns: 1fr;
   }
 
   .two-col {
