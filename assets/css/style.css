@@ -684,6 +684,12 @@ img {
 /* ============================================
    Responsive
    ============================================ */
+@media (min-width: 769px) and (max-width: 860px) {
+  .site-nav a {
+    padding: 6px 9px;
+  }
+}
+
 @media (max-width: 768px) {
   .nav-toggle {
     display: flex;

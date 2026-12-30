@@ -15,6 +15,7 @@ This is the academic homepage of Kenichi Satoh (佐藤健一), hosted at `https:
 - Content pages (Markdown with embedded HTML):
   - `index.md` — 近況 (News/Home)
   - `gallery.md` — 展示 (Gallery/Showcase)
+  - `research.md` — 研究 (Research; KaTeX formulas, figures and numbers from `image/make_research_figs.R`)
   - `laboratory.md` — ゼミ (Seminar/Lab)
   - `cv.md` — 略歴 (CV/Biography)
   - `papers.md` — 論文 (Publications, ~110 papers)
