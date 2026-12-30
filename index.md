@@ -12,7 +12,8 @@ title_en: Home
     <p class="photo-caption">彦根駅前 2024/05/29</p>
   </div>
   <div class="hero-content">
-    <h1>滋賀大学データサイエンス学系教授 佐藤健一</h1>
+    <h1>佐藤健一</h1>
+    <p class="hero-title">滋賀大学データサイエンス学系教授</p>
     <div class="contact-info">
       〒522-8522 滋賀県彦根市馬場1丁目1-1<br>
       Phone: 0749-27-1067 内線(1067)<br>
